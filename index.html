@@ -9,109 +9,40 @@
         body {
             margin: 0;
             font-family: Arial, sans-serif;
-            background: #f5f5f5;
             color: #333;
+            scroll-behavior: smooth;
         }
 
-        .container {
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 40px 20px;
+        header {
+            position: sticky;
+            top: 0;
+            background: #ffffff;
+            border-bottom: 1px solid #eee;
+            z-index: 1000;
         }
 
-        h1 {
-            font-size: 36px;
-            margin-bottom: 10px;
+        .nav {
+            max-width: 1100px;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
         }
 
-        .subtitle {
-            font-size: 18px;
-            margin-bottom: 30px;
+        .nav-left {
+            font-weight: bold;
         }
 
-        .advantages {
-            background: #fff;
-            padding: 30px;
-            border-radius: 8px;
-            margin-bottom: 40px;
+        .nav-right a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
         }
 
-        .advantages ul {
-            padding-left: 20px;
+        .nav-right a:hover {
+            color: #2e7d32;
         }
 
-        .advantages li {
-            margin-bottom: 10px;
-        }
-
-        .form-box {
-            background: #fff;
-            padding: 30px;
-            border-radius: 8px;
-        }
-
-        input, textarea, button {
-            width: 100%;
-            padding: 12px;
-            margin-bottom: 15px;
-            font-size: 16px;
-        }
-
-        button {
-            background: #2e7d32;
-            color: #fff;
-            border: none;
-            cursor: pointer;
-            border-radius: 4px;
-        }
-
-        button:hover {
-            background: #256428;
-        }
-
-        footer {
-            text-align: center;
-            padding: 20px;
-            font-size: 14px;
-            color: #777;
-        }
-    </style>
-</head>
-<body>
-
-    <div class="container">
-        <h1>Корпоративное питание</h1>
-        <p class="subtitle">
-            Вкусные обеды для вашей организации на каждый день.  
-            Только свежие и качественные продукты.
-        </p>
-
-        <div class="advantages">
-            <h2>Почему выбирают нас</h2>
-            <ul>
-                <li>Готовка и сбор наборов питания каждый день</li>
-                <li>Используем только проверенных поставщиков</li>
-                <li>Собственное производство более 500 м²</li>
-                <li>Конкурентная стоимость наборов (зависит от количества)</li>
-            </ul>
-        </div>
-
-        <div class="form-box">
-            <h2>Оставить заявку</h2>
-
-            <form action="https://formspree.io/f/xxxxxxx" method="POST">
-                <input type="text" name="name" placeholder="Ваше имя" required>
-                <input type="tel" name="phone" placeholder="Телефон" required>
-                <textarea name="message" placeholder="Комментарий"></textarea>
-
-                <button type="submit">Отправить заявку</button>
-            </form>
-        </div>
-    </div>
-
-    <footer>
-        © Корпоративное питание
-    </footer>
-
-</body>
-</html>
+        .nav-but
